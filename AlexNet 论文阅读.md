@@ -1,3 +1,9 @@
+---
+tags:
+  - 深度学习
+  - 图像分类
+  - 论文
+---
 # [ImageNet Classification with Deep Convolutional Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf)
 
 ## Abstract
@@ -185,3 +191,4 @@ $$
 
 为了简化实验，作者没有使用任何的无监督预训练，尽管作者认为它会有用，特别是当获得足够的计算能力来显著地提升网络大小，而不用相应地提升的标注数据的数量。到目前为止，作者的结果已经得到改善，因为作者使他的网络更大，并且训练时间更长，但为了匹配人类视觉系统的 infero-temporal 路径，还有许多工作要做。最终，作者想在视频序列上使用非常大且深的卷积网络，视频中有一些时序信息，而这些信息在静态图像中是缺失的或很少的。
 
+下一篇看 [[ZFNet 论文阅读]]]
